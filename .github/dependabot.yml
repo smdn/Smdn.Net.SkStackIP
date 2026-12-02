@@ -78,4 +78,5 @@ updates:
 
       # The following packages should be updated manually, so ignore them.
       - dependency-name: "System.IO.Pipelines"
+      - dependency-name: "System.IO.Ports"
         # No update-types; i.e., ignore any updates
